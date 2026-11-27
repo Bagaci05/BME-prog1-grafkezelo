@@ -1,7 +1,7 @@
 #include <stdio.h>
 #include <stdlib.h>
 #include "graf.h"
-
+#include <float.h>
 
 Graf *bfs(const Graf *srcGraf, int startId){
     if (srcGraf == NULL){
@@ -158,6 +158,4 @@ Graf *dfs(const Graf *srcGraf, int startId){
     return dfsGraf;   
 }
 
-
-Graf *dajkstra(const Graf *srcGraf);
 

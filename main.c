@@ -10,8 +10,13 @@ int main(int argc, char *argv[]) {
     }
 
     Graf* graf = grafBeolvas(argv[1]);
-
-    initMenu(graf); 
-
+    if(graf == NULL){
+        return 0;
+    }
+    if(argc == 2){
+        initMenu(graf, "graf.out"); 
+    }else if(argc == 3){
+        initMenu(graf, argv[2]);
+    }
    freeGraf(graf);
 }
